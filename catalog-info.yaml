@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: go-lang-conversor
+  description: "Um repositório de teste para validar o Discovery do Backstage"
+  annotations:
+    github.com/project-slug: "RoDev-Ops/go-lang-conversor"
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  lifecycle: experimental
+  owner: guests 
